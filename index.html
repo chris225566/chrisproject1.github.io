@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myanmar Domestic Motor</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+
+    }
+
+    footer {
+      display: block;
+
+    }
+
+    body {
+      background-color: black;
+      font-family: inherit;
+      color: white;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+
+    h1 {
+      color: white;
+      padding: 10px;
+      margin: 20px;
+      height: 100px;
+      width: 500px;
+
+    }
+
+    p {
+      color: white;
+    }
+
+    .lan2 {
+      height: auto;
+      width: 100%;
+      border-radius: 30px;
+    }
+
+    .gradient {
+      position: absolute;
+      top: 0;
+      right: 0;
+      opacity: 0.5;
+      z-index: -1;
+
+
+    }
+
+    .layer-blur {
+      height: 0;
+      width: 30rem;
+      position: absolute;
+      top: 20%;
+      right: 0;
+      box-shadow: 0 0 700px 15px white;
+      rotate: -30deg;
+      z-index: -1;
+    }
+
+    .use1 {
+      padding: 0px;
+      margin: auto;
+      height: 300px;
+    }
+
+    .card-img-top2 {
+      height: 122px;
+
+    }
+
+    .footer {
+      margin-top: 150px;
+      width: 100%;
+      padding: 150px 15%;
+      display: flex;
+
+
+    }
+
+    .footer div {
+      text-align: center;
+    }
+
+    .col-2 {
+      flex-grow: 2;
+    }
+
+    .footer div h3 {
+      font-weight: 300;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .col-2 a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      margin: 10px;
+    }
+
+    .col-3 {
+      color: white;
+    }
+
+    .gradient1 {
+      position: absolute;
+      top: 0;
+      right: 0;
+      opacity: 0.5;
+      z-index: -1;
+    }
+
+    .logo {
+      padding: 10px;
+      margin: auto;
+      height: 80px;
+    }
+
+    .h5n {
+
+      position: relative;
+      margin-left: 50%;
+
+    }
+
+    .h5n1 {
+      padding: 100px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      position: absolute;
+      backdrop-filter: 65px;
+
+
+
+    }
+
+    .ast1 {
+      border-radius: 15px;
+    }
+
+
+    .nav-item .nav-link {
+      font-size: large;
+      font-family: monospace;
+      margin: 30px;
+      letter-spacing: 0;
+
+
+    }
+
+    .nav-item :hover {
+      background-color: grey;
+      border-radius: 50px;
+      transition: 0.5s;
+    }
+
+
+
+    .carousel-item {
+      padding-top: 50px;
+      width: 100vh;
+
+
+    }
+
+    .card {
+      border-radius: 20px;
+
+    }
+
+    .carousel-caption {
+      padding-bottom: 12%;
+      width: 60%;
+      margin: auto;
+      z-index: 2;
+    }
+
+    .card img {
+      border-radius: 20px;
+    }
+
+
+
+    .lambo1 {
+      width: 100%;
+      height: auto;
+      margin: 10px auto;
+    }
+
+    .card-text {
+      color: black;
+    }
+
+    .ast1 {
+      height: 400px;
+      margin-top: 10px;
+    }
+
+    .navbar {
+      backdrop-filter: blur(60px);
+      display: flex;
+      height: 14%;
+
+      justify-content: space-around;
+
+    }
+
+    .card-body {
+      font-size: 14px;
+    }
+
+    .Visit {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+    }
+
+    /* Mobile Responsive */
+
+    @media (max-width: 600px) {
+      header {
+        font-size: 20px;
+        padding: 15px;
+
+      }
+
+
+      .logo {
+        padding: 10px;
+        margin: auto;
+        height: 60px;
+      }
+
+      .card {
+        height: 500px;
+        width: 450px;
+        font-size: 80px;
+
+      }
+
+      .card img {
+        height: 400px;
+        width: 448px;
+
+      }
+
+      .card text {
+        font-size: 80px;
+      }
+
+      .sell11 {
+        margin-left: auto;
+        margin-right: auto;
+        height: 200px;
+        width: 450px;
+
+      }
+
+      .ast1 {
+        height: 300px;
+        width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .footer{
+       font-size:17px;
+       justify-content: space-around;
+      }
+      .col-3{
+        margin-left: 80px;
+       
+
+      }
+      .col-.a{
+        text-align: center;
+        margin-left: 20px;
+
+       
+      }
+    
+    }
+  </style>
+
+</head>
+<body>
+  <img src="./logo/gradient.png" alt="" class="gradient">
+  <div class="layer-blur"></div>
+
+
+  <nav data-aos="fade-down" data-aos-duration="3000" class="navbar navbar-expand-lg navbar-dark pt-1 pb-1 fixed-top
+  
+  " class="navbar">
+    <div class="container fixed-top">
+      <a class="navbar-brand" href="#home">
+        <img src="./logo/mdm-high-resolution-logo-grayscale-transparent.png" alt="" class="logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 w-100">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./Usedcar.html">Used cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./Sell.html">Sell your car</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./Newcars.html">New cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./Electric.html">Electric cars</a>
+          </li>
+          <li class="nav-item ms-lg-auto">
+            <a class="nav-link active" aria-current="page" href="./myacc.html">My Account</a>
+          </li>
+
+
+
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Nav -->
+
+
+
+
+  <section id="home"></section>
+  <div class="container mt-5">
+
+    <div class="row">
+
+      <div data-aos="fade-down" data-aos-duration="1500" class="col-md-7 p-5">
+        <!-- <h1>WELCOME TO<br> Myanmar Domestic Motor</h1> -->
+
+        <img src="./logo/mer1.jpg" alt="" class="lan2">
+        <p>Reserve a car online with MDM. You have the option to add part exchange or finance to your deal. Then, the
+          seller will be in touch to complete the sale</p>
+      </div>
+
+      <div div data-aos="fade-left" data-aos-duration="1500" class="col-md-5 mt-5">
+
+        <a href=""><img src="./logo/lambo1.jpg" alt="" class="lambo1"></a>
+        <h3 class="h3lam ms-5">LIMITED SPORT CAR <button style="border-radius: 20px;" type="button1"
+            class="btn btn-secondary"><a href="./Visit.html" class="Visit">Visit Now</a></button></a></h3>
+
+
+
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Used -->
+
+
+  <section id="use"></section>
+  <div data-aos="fade-down" data-aos-duration="1500" class="container">
+
+    <h3 class="text-center pt-5 p-5 mt-5 mb-5">GOOD HANDS</h3>
+
+    <div class="row">
+      <div class="col-lg">
+        <div class="card">
+          <img src="./logo/use4.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Toyota LandCruiser 2000</h5>
+            <p class="card-text">
+              <b>Specifications:</b>
+            <ul>
+              <li><b>Engine:</b> 4.7-Liter</li>
+              <li><b>Transmission:</b> 4-speed automatic.</li>
+
+              <li><b>Seating Capacity:</b> 8 passengers.</li>
+            </ul>
+            </p>
+            <a href="used" class="btn btn-secondary">Contact Now</a>
+            <a href="used" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="col-lg">
+        <div class="card">
+          <img src="./usedcars.img/resized_sell7.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Cadillac 2015</h5>
+            <p class="card-text">
+              <b>Specifications:</b>
+            <ul>
+              <li><b>Engine:</b> 3.0-Liter</li>
+              <li><b>Transmission:</b> 4-speed automatic.</li>
+
+              <li><b>Seating Capacity:</b> 8 passengers.</li>
+            </ul>
+            </p>
+            <a href="used" class="btn btn-secondary">Contact Now</a>
+            <a href="used" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-lg">
+        <div class="card">
+          <img src="./logo/use1.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Toyota LandCruiser 2010</h5>
+            <p class="card-text">
+              <b>Specifications:</b>
+            <ul>
+              <li><b>Engine:</b> 7-liter V8,</li>
+              <li><b>Transmission:</b> Six-speed automatic.</li>
+
+              <li><b>Seating Capacity:</b> 8 passengers.</li>
+            </ul>
+            </p>
+            <a href="used" class="btn btn-secondary">Contact Now</a>
+            <a href="used" class="btn btn-primary">View More</a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </section>
+
+
+  <!-- use -->
+
+
+
+  <!-- sell -->
+  <section id="sell"></section>
+
+
+  <div data-aos="fade-down" data-aos-duration="1500" class="container pt-5 mt-5 mb-5">
+    <h3 class="text-center mt-5 mb-3 p-2"></h3>
+    <div class="d-grid gap-2 col-6 mx-auto">
+
+
+
+    </div>
+    <img style="border-radius:40%;" src="./logo/sell-your-car.avif" alt="" class="sell11">
+
+
+
+  </div>
+  </div>
+  <!-- sell -->
+
+
+  <!-- New Cars -->
+
+
+
+
+  <!-- New Cars -->
+
+  <!-- Electric cars -->
+  <section id="electric"></section>
+
+  <div data-aos="fade-down" data-aos-duration="1500" class="container">
+    <h3 class="text-center pt-5 p-5 mt-5">REDUCE AIR POLLUTION</h3>
+
+    <div class="row">
+
+
+
+
+
+      <div class="col-lg">
+        <div class="card">
+          <img src="./usedcars.img/e5 (1).jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Mercedes E</h5>
+            <p class="card-text">
+              <b>Specifications:</b>
+            <ul>
+              <li><b>Range:</b>Up to 368Miles</li>
+              <li><b>Top Speed:</b> 200mph</li>
+              <li><b>Peak Power:</b> 1000Hp.</li>
+            </ul>
+            </p>
+            <a href="used" class="btn btn-secondary">ContactNow</a>
+            <a href="used" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-lg">
+        <div class="card">
+          <img src="./usedcars.img/e4 (1).webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW I7</h5>
+            <p class="card-text">
+              <b>Specifications:</b>
+            <ul>
+              <li><b>Range:</b>Up to 368Miles</li>
+              <li><b>Top Speed:</b> 200mph</li>
+              <li><b>Peak Power:</b> 1000Hp.</li>
+            </ul>
+            </p>
+            <a href="used" class="btn btn-secondary">ContactNow</a>
+            <a href="used" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+  </div>
+  </div>
+
+  <!-- Electric car -->
+
+  <!-- footer -->
+
+  <div class="footer">
+    <div class="col-">
+      <h3>More Information</h3>
+      <p><small>Receive news, offers, and exclusive opportunities.</small><br><small>©2025 MDM Myanmar, LLC</small></p>
+    </div>
+    <div class="col-2">
+      <div class="row144">
+        <a href="./Aboutus.html">About Us</a>
+        <a href="./company.html">Company</a>
+        <a href="./contact.html">Contact Us</a>
+
+      </div>
+
+    </div>
+    <div class="col-3">
+      <a href=""><i class="bi bi-twitter me-4"></i></a>
+      <a href=""><i class="bi bi-linkedin me-4"></i></a>
+      <a href=""><i class="bi bi-instagram me-4"></i></a>
+      <a href=""><i class="bi bi-facebook me-4"></i></a>
+
+
+
+    </div>
+  </div>
+  <!-- footer -->
+  
+
+
+  
+
+
+
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>
